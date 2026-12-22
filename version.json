@@ -1,0 +1,7 @@
+{
+  "version": 47,
+  "url": "https://raw.githubusercontent.com/quangnv1097/glorizzle/main/APP_DUNG_code_v47.zip",
+  "sha256": "bf56ced7b8a20e5dce97a7c351e60ff84fd7dc3b8daeaba4857a723984d88cf5",
+  "notes": "Thêm nút View: kiểm tra file Dựng có bị lặp mục đích sử dụng, thiếu thông tin các bên không",
+  "min_launcher": 2
+}
